@@ -47,11 +47,11 @@ Say what will stop people from finding this site, or from acting once they are o
 17. **Custom 404** with a way back, returning a real 404 status.
 18. **Thank-you page** or clear confirmation after a form, saying what happens next.
 19. **Map and directions,** for a business people visit.
-20. **Privacy policy** linked from every page, and legal notice where required.
+20. **Legal pages** linked from every page: privacy policy, legal notice where required, terms of use for a service, and when something is sold, terms of sale with withdrawal and refund rights. They describe what the site really does: never invent company details, and flag them for review by someone qualified.
 
 ### measure
 21. **Analytics** records visits and the main action.
-22. **Consent** collected before non-essential trackers load, where the law requires it (EU, UK). This is a checklist, not legal advice.
+22. **Consent** collected before non-essential trackers load, where the law requires it (EU, UK), with a cookie policy listing them. Only strictly necessary cookies: no banner needed. This is a checklist, not legal advice.
 23. **Loading speed** on a phone: measure it (Lighthouse or similar), note heavy images and blocking scripts.
 24. **Google Search Console and Bing Webmaster Tools** set up and the sitemap submitted.
 

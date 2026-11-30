@@ -65,7 +65,7 @@ With a local or test environment, prove 9 and 10 with two accounts: B tries to r
 
 ### data
 23. **Automatic backups** of the database and user files, and a restore that was actually tried.
-24. **Privacy basics:** privacy policy, legal notice where required, account and data deletion that works, consent before non-essential trackers. This is a checklist, not legal advice.
+24. **Privacy basics:** privacy policy, legal notice where required, account and data deletion that works, consent before non-essential trackers, forms and database that collect only what the app uses, with consent where required (marketing emails, sensitive data). This is a checklist, not legal advice.
 
 ## Report
 
