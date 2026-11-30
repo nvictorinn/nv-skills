@@ -49,7 +49,7 @@ Problems cross topics, so a topic audit is never a clean bill of health. List th
 
 **Success.** Every action gives a visible signal, sized to the action. Often the visible change is enough. Celebration only for rare moments.
 
-**Forms.** Validate when leaving a field, not during first entry, and clear the error as soon as it is fixed. Show remaining characters when limited. Tick off password rules live. Prefill what is known. Accept natural input and normalize it, but never guess ambiguous values such as dates. Mark required fields when it is not obvious. Group long forms into steps. Client limits match backend constraints (length, type, required): read the schema or migrations. In repeated entry, Return goes to the next field and new rows take focus.
+**Forms.** Validate when leaving a field, not during first entry, and clear the error as soon as it is fixed. Show remaining characters when limited. Tick off password rules live. Prefill what is known. Accept natural input and normalize it, but never guess ambiguous values such as dates. Mark required fields when it is not obvious. Group long forms into steps. Show the expected format before typing, not only in the error. A field fits its data; one-time codes and formatted inputs accept paste and autofill, whatever their shape (separate boxes included). Client limits match backend constraints (length, type, required): read the schema or migrations. In repeated entry, Return goes to the next field and new rows take focus.
 
 **Buttons.** States: default, hover (pointer only, `@media (hover: hover)`), focus (visible), pressed (immediate feedback), loading (inside the button), disabled. Prefer an enabled Submit that, pressed too early, shows what is missing and moves focus there. Disable only during an action in progress or when the reason is plain from context.
 
@@ -57,7 +57,7 @@ Problems cross topics, so a topic audit is never a clean bill of health. List th
 
 **Conventions (Jakob).** Keep familiar patterns (logo goes home, magnifier means search). Respect platform differences and mirror for RTL locales. Be original where it helps the task, not in where things are. A status color (success, error, warning, info) keeps one meaning everywhere; the brand or accent color does not double as a status, and red is not used for harmless actions.
 
-**Choices (Hick).** Fewer options at one moment: defaults, groups, filters, steps. Progressive disclosure: reveal the rest on request, but keep the main feature visible.
+**Choices (Hick).** Fewer options at one moment: defaults, groups, filters, steps. Progressive disclosure: reveal the rest on request, but keep the main feature visible. A long list of options (countries, contacts) can be filtered by typing. What matters most on a screen is seen first: the key figure or the main action is not styled like secondary detail.
 
 **Complexity (Tesler).** Move complexity into the product: detect, parse, remember, default. Design for someone distracted and in a hurry.
 
