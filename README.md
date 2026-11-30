@@ -47,6 +47,17 @@ Checks a web or mobile app before it goes online: leaked secrets, login protecti
 
 Groups: `secrets`, `auth`, `access`, `input`, `production`, `data`. It does not replace a penetration test. For a review of pending changes only, use `/security-review`.
 
+### site-check
+
+Checks a website or landing page before it goes online, for being found and for convincing visitors: titles and descriptions, `robots.txt` and sitemap, share images, calls to action, reviews, FAQ, 404 and thank-you pages, analytics and consent, speed. 24 checks with the same verdicts as launch-check. It changes nothing until you ask, and never invents reviews, case studies or photos.
+
+```
+/nv-skills:site-check                 whole public site, all groups
+/nv-skills:site-check search trust    some groups
+```
+
+Groups: `search`, `trust`, `pages`, `measure`. It covers the basics, not a full SEO audit.
+
 ## Files
 
 - `.claude-plugin/plugin.json`, `.claude-plugin/marketplace.json`: plugin and marketplace manifests.
@@ -56,6 +67,7 @@ Groups: `secrets`, `auth`, `access`, `input`, `production`, `data`. It does not 
 - `skills/ux-fix/references/examples.md`: before/after code for the common fixes.
 
 - `skills/launch-check/SKILL.md`: the pre-launch checks and report format.
+- `skills/site-check/SKILL.md`: the search and conversion checks and report format.
 
 A new skill goes in `skills/<name>/SKILL.md`.
 
