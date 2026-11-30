@@ -55,13 +55,13 @@ Problems cross topics, so a topic audit is never a clean bill of health. List th
 
 **Tap targets (Fitts).** Interactive area bigger than the icon, labels part of their control, gaps between adjacent actions, frequent actions in thumb reach. Tappable rows must not fire while scrolling.
 
-**Conventions (Jakob).** Keep familiar patterns (logo goes home, magnifier means search). Respect platform differences and mirror for RTL locales. Be original where it helps the task, not in where things are.
+**Conventions (Jakob).** Keep familiar patterns (logo goes home, magnifier means search). Respect platform differences and mirror for RTL locales. Be original where it helps the task, not in where things are. A status color (success, error, warning, info) keeps one meaning everywhere; the brand or accent color does not double as a status, and red is not used for harmless actions.
 
 **Choices (Hick).** Fewer options at one moment: defaults, groups, filters, steps. Progressive disclosure: reveal the rest on request, but keep the main feature visible.
 
 **Complexity (Tesler).** Move complexity into the product: detect, parse, remember, default. Design for someone distracted and in a hurry.
 
-**Microcopy.** Buttons lead with a specific verb that says the outcome ("Save changes", "Delete 3 files"), never bare "OK"/"Submit"/"Click here". Calm, blame-free, no jargon, one term per concept, in the product's language. Clarity beats cleverness at decision points. Templates for errors, empty states, success: [references/copy.md](references/copy.md).
+**Microcopy.** Buttons lead with a specific verb that says the outcome ("Save changes", "Delete 3 files"), never bare "OK"/"Submit"/"Click here". Calm, blame-free, no jargon, one term per concept, in the product's language. Clarity beats cleverness at decision points. Cut text that does no work: a subtitle that restates the title, a paragraph explaining an obvious screen, section or button. Keep it only if removing it would make someone hesitate or get it wrong. Templates for errors, empty states, success: [references/copy.md](references/copy.md).
 
 **Accessibility.** Text contrast 4.5:1 (3:1 for large text and UI icons). Every input has a visible label (placeholder is not a label). On web, everything usable by keyboard, in logical tab order, with a visible focus ring; open modals keep focus inside until closed. On native, every control has a screen reader label that tells similar items apart. Never convey meaning by color alone. Alt text on meaningful images, none on decorative ones. Respect reduced motion and text scaling. Announce errors and status changes to screen readers.
 
