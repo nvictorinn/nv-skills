@@ -36,10 +36,10 @@ Say what would hurt the user or the owner if this app went online today. Every v
 A hosted auth provider covers several of these: confirm its settings instead of the code.
 
 4. **Rate limiting** on login, signup, password reset and code verification, enforced on the server.
-5. **Passwords hashed** with argon2, bcrypt or scrypt. Never plain, reversible or a bare SHA/MD5.
-6. **Sessions expire,** logout invalidates them, reset links are single-use and short-lived. Cookies are `HttpOnly`, `Secure`, `SameSite`; cookie-based writes are protected against CSRF.
+5. **Passwords** hashed with argon2, bcrypt or scrypt, never plain, reversible or a bare SHA/MD5. A minimum length is enforced on the server, not only in the form (8 at least, 15 when the password is the only factor), and known leaked passwords are refused. Length beats composition rules.
+6. **Sessions expire,** logout invalidates them, reset links are single-use and short-lived. On the web, session tokens are not kept in `localStorage` or `sessionStorage`, where any injected script reads them: cookies are `HttpOnly`, `Secure`, `SameSite`, and cookie-based writes are protected against CSRF. On mobile, tokens go in the keychain or keystore.
 7. **No account enumeration.** Same message for wrong email and wrong password; reset and signup do not reveal whether an account exists.
-8. **Email confirmed** before the account can do anything that costs money or reaches other people.
+8. **Accounts are proven.** Email (or phone) confirmed before the account can do anything that costs money or reaches other people. Admin accounts require a second factor, checked on the server.
 
 ### access
 9. **Row level security** on every table the client can reach (Supabase, Postgres; Firebase rules likewise), storage buckets included. Enabled is not enough: read each policy, flag `using (true)` or `with check (true)` on private data, and views or `security definer` functions that bypass it.
