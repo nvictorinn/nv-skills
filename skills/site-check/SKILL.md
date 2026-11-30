@@ -24,11 +24,11 @@ Say what will stop people from finding this site, or from acting once they are o
 ## Checks
 
 ### search
-1. **Unique title** on every public page.
+1. **Unique title** on every public page. Each page meant to be found targets one search a visitor would actually type, and its title and main heading say it.
 2. **Unique meta description** on every public page.
 3. **`robots.txt`** present and not blocking pages that should be found; no leftover `noindex`.
 4. **`sitemap.xml`** lists the public pages.
-5. **Internal links:** every page is reachable by a real link, none broken.
+5. **Internal links:** every page is reachable by a real link, none broken. The link text says where it goes, never just "click here" or "read more".
 6. **Breadcrumb** when the site is more than two levels deep.
 7. **Alt text** on meaningful images, empty on decorative ones.
 8. **Social share image** and title (Open Graph) on the pages people share.
@@ -53,7 +53,7 @@ Say what will stop people from finding this site, or from acting once they are o
 21. **Analytics** records visits and the main action.
 22. **Consent** collected before non-essential trackers load, where the law requires it (EU, UK). This is a checklist, not legal advice.
 23. **Loading speed** on a phone: measure it (Lighthouse or similar), note heavy images and blocking scripts.
-24. **Search Console** or equivalent set up and the sitemap submitted.
+24. **Google Search Console and Bing Webmaster Tools** set up and the sitemap submitted.
 
 ## Report
 
