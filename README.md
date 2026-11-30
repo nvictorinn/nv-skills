@@ -35,6 +35,18 @@ Findings are ranked by severity and frequency. Every blocker is always shown, th
 
 Topics: `states`, `loading`, `partial`, `errors`, `empty`, `success`, `forms`, `buttons`, `targets`, `conventions`, `choices`, `complexity`, `copy`, `a11y`, `edge`, `navigation`, `mobile`.
 
+### launch-check
+
+Checks a web or mobile app before it goes online: leaked secrets, login protection, access rules, input and uploads, production settings, costs, backups and privacy. 24 checks, each with a verdict backed by evidence (fail, pass, unverified, not applicable). It changes nothing until you ask for fixes, and only tests code and environments you own.
+
+```
+/nv-skills:launch-check                  whole app, all groups
+/nv-skills:launch-check secrets access   some groups
+/nv-skills:launch-check apps/web         one folder
+```
+
+Groups: `secrets`, `auth`, `access`, `input`, `production`, `data`. It does not replace a penetration test. For a review of pending changes only, use `/security-review`.
+
 ## Files
 
 - `.claude-plugin/plugin.json`, `.claude-plugin/marketplace.json`: plugin and marketplace manifests.
@@ -42,6 +54,8 @@ Topics: `states`, `loading`, `partial`, `errors`, `empty`, `success`, `forms`, `
 - `skills/ux-fix/references/rules.md`: the rules with numbers and examples (states, loading, errors, forms, buttons, accessibility, edge cases, navigation, mobile, UX laws).
 - `skills/ux-fix/references/copy.md`: UI copy rules and templates (buttons, errors, empty states, success, confirmations).
 - `skills/ux-fix/references/examples.md`: before/after code for the common fixes.
+
+- `skills/launch-check/SKILL.md`: the pre-launch checks and report format.
 
 A new skill goes in `skills/<name>/SKILL.md`.
 
