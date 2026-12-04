@@ -58,6 +58,16 @@ Checks a website or landing page before it goes online, for being found and for 
 
 Groups: `search`, `trust`, `pages`, `measure`. It covers the basics, not a full SEO audit.
 
+### unslop
+
+Turns an AI-looking interface into a designed one: finds a direction from the product, then fixes spacing, color, icons, copy, type, layout, visuals and motion. It is [unslop](https://heydamir.design/unslop) by Damir Sokolovsky ([@heydamir](https://x.com/heydamir)), included here with a few extra signs.
+
+```
+/nv-skills:unslop
+```
+
+If you also have the original in `~/.claude/skills/unslop`, both appear in the skill list.
+
 ## Files
 
 - `.claude-plugin/plugin.json`, `.claude-plugin/marketplace.json`: plugin and marketplace manifests.
@@ -68,9 +78,10 @@ Groups: `search`, `trust`, `pages`, `measure`. It covers the basics, not a full 
 
 - `skills/launch-check/SKILL.md`: the pre-launch checks and report format.
 - `skills/site-check/SKILL.md`: the search and conversion checks and report format.
+- `skills/unslop/`: the unslop skill, its references and its two scripts (they need Playwright, and ffmpeg for video).
 
 A new skill goes in `skills/<name>/SKILL.md`.
 
 ## License
 
-MIT, see `LICENSE`. `skills/ux-fix/references/copy.md` is adapted from the `pm-uxwriting` skills in [pm-claude-skills](https://github.com/mohitagw15856/pm-claude-skills) by Mohit Aggarwal (MIT).
+MIT, see `LICENSE`, except `skills/unslop/`: unslop by Damir Sokolovsky, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), modified here (a note in `SKILL.md` and an added section in `references/signs.md`). `skills/ux-fix/references/copy.md` is adapted from the `pm-uxwriting` skills in [pm-claude-skills](https://github.com/mohitagw15856/pm-claude-skills) by Mohit Aggarwal (MIT).
