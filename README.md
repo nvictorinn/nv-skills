@@ -37,7 +37,7 @@ Topics: `states`, `loading`, `partial`, `errors`, `empty`, `success`, `forms`, `
 
 ### launch-check
 
-Checks a web or mobile app before it goes online: leaked secrets, login protection, access rules, input and uploads, production settings, costs, backups and privacy. 24 checks, each with a verdict backed by evidence (fail, pass, unverified, not applicable). It changes nothing until you ask for fixes, and only tests code and environments you own.
+Checks a web or mobile app before it goes online: leaked secrets, login protection, access rules, business rules, input and uploads, AI features, payments, production settings, costs, backups and privacy. 26 checks, each with a verdict backed by evidence (fail, pass, unverified, not applicable). It changes nothing until you ask for fixes, and only tests code and environments you own.
 
 ```
 /nv-skills:launch-check                  whole app, all groups
