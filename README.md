@@ -49,7 +49,7 @@ Groups: `secrets`, `auth`, `access`, `input`, `production`, `data`. It does not 
 
 ### site-check
 
-Checks a website or landing page before it goes online, for being found and for convincing visitors: titles and descriptions, `robots.txt` and sitemap, share images, calls to action, reviews, FAQ, 404 and thank-you pages, analytics and consent, speed. 24 checks with the same verdicts as launch-check. It changes nothing until you ask, and never invents reviews, case studies or photos.
+Checks a website or landing page before it goes online, for being found and for convincing visitors: titles and descriptions, `robots.txt` and sitemap, share images, calls to action, reviews, FAQ, 404 and thank-you pages, analytics and consent, speed, rights to images and fonts. 25 checks with the same verdicts as launch-check. It changes nothing until you ask, and never invents reviews, case studies or photos.
 
 ```
 /nv-skills:site-check                 whole public site, all groups

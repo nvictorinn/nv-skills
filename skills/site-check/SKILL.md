@@ -37,23 +37,24 @@ Say what will stop people from finding this site, or from acting once they are o
 ### trust
 10. **Clear call to action** visible without scrolling, saying what happens next.
 11. **Call to action kept in reach on mobile** (sticky) on long pages, without covering content.
-12. **Real customer reviews.**
+12. **Real customer reviews.** Reviews, ratings, figures and promises already on the site trace back to a real source the owner can show: ask for it, and fail the ones with none.
 13. **Case study** or concrete example of a result.
 14. **Real photo** of the team or founder.
-15. **FAQ** answering what stops a visitor (price, cancellation, data, delay).
-16. **Response or delivery time** stated, and one the owner can keep.
+15. **Rights to content:** photos, illustrations, icons, fonts, video and music are the owner's or licensed for this use. No proof in the project: Unverified, naming the files.
+16. **FAQ** answering what stops a visitor (price, cancellation, data, delay).
+17. **Response or delivery time** stated, and one the owner can keep.
 
 ### pages
-17. **Custom 404** with a way back, returning a real 404 status.
-18. **Thank-you page** or clear confirmation after a form, saying what happens next.
-19. **Map and directions,** for a business people visit.
-20. **Legal pages** linked from every page: privacy policy, legal notice where required, terms of use for a service, and when something is sold, terms of sale with withdrawal and refund rights. They describe what the site really does: never invent company details, and flag them for review by someone qualified.
+18. **Custom 404** with a way back, returning a real 404 status.
+19. **Thank-you page** or clear confirmation after a form, saying what happens next.
+20. **Map and directions,** for a business people visit.
+21. **Legal pages** linked from every page: privacy policy, legal notice where required, terms of use for a service, and when something is sold, terms of sale with withdrawal and refund rights. They describe what the site really does: never invent company details, and flag them for review by someone qualified.
 
 ### measure
-21. **Analytics** records visits and the main action.
-22. **Consent** collected before non-essential trackers load, where the law requires it (EU, UK), with a cookie policy listing them. Only strictly necessary cookies: no banner needed. This is a checklist, not legal advice.
-23. **Loading speed** on a phone: measure it (Lighthouse or similar), note heavy images and blocking scripts.
-24. **Google Search Console and Bing Webmaster Tools** set up and the sitemap submitted.
+22. **Analytics** records visits and the main action.
+23. **Consent** collected before non-essential trackers load, where the law requires it (EU, UK), with a cookie policy listing them. Third-party embeds (video, maps, external fonts, chat widgets) count too: none sets a non-essential tracker before consent, and the policies name them. Only strictly necessary cookies: no banner needed. This is a checklist, not legal advice.
+24. **Loading speed** on a phone: measure it (Lighthouse or similar), note heavy images and blocking scripts.
+25. **Google Search Console and Bing Webmaster Tools** set up and the sitemap submitted.
 
 ## Report
 
@@ -64,6 +65,6 @@ In the language of the conversation, readable by someone who has not read the co
 3. **Unverified:** one line each, with where to check.
 4. **Passed** and **N/A:** one line each.
 
-State what was not covered. Do not promise rankings, traffic or sales.
+State what was not covered. For accessibility only alt text is checked here: say so, and point to `ux-fix a11y`. Do not promise rankings, traffic or sales.
 
 Then offer to fix, blockers first. For a deeper SEO audit, point to a dedicated SEO skill if one is installed.
