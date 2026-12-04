@@ -84,4 +84,4 @@ A new skill goes in `skills/<name>/SKILL.md`.
 
 ## License
 
-MIT, see `LICENSE`, except `skills/unslop/`: unslop by Damir Sokolovsky, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), modified here (a note in `SKILL.md` and an added section in `references/signs.md`). `skills/ux-fix/references/copy.md` is adapted from the `pm-uxwriting` skills in [pm-claude-skills](https://github.com/mohitagw15856/pm-claude-skills) by Mohit Aggarwal (MIT).
+MIT, see `LICENSE`, except `skills/unslop/`: unslop by Damir Sokolovsky, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), modified here (a note and a checklist line in `SKILL.md`, and an added section in `references/signs.md`). `skills/ux-fix/references/copy.md` is adapted from the `pm-uxwriting` skills in [pm-claude-skills](https://github.com/mohitagw15856/pm-claude-skills) by Mohit Aggarwal (MIT).

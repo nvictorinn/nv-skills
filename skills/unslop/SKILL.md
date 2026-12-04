@@ -12,7 +12,7 @@ metadata:
 
 unslop was created by Damir Sokolovsky ([@heydamir](https://x.com/heydamir)), who started the Unslopping series on X. It is licensed under CC BY 4.0, so keep this credit in any copy or adaptation.
 
-This copy is part of nv-skills. Original: https://heydamir.design/unslop. License: https://creativecommons.org/licenses/by/4.0/. Changes made here: this note, and the "Added in nv-skills" section of [references/signs.md](references/signs.md).
+This copy is part of nv-skills. Original: https://heydamir.design/unslop. License: https://creativecommons.org/licenses/by/4.0/. Changes made here: this note, the squint test in the checklist, and the "Added in nv-skills" section of [references/signs.md](references/signs.md).
 
 Vibecoded UI fails in the same predictable ways. Every surface glows, every label has an emoji, spacing is whatever the model typed that day, and the copy shouts. Unslopping fixes the craft and keeps the product. The features, content and order of sections stay. What changes is that every size, color, word and image becomes deliberate.
 
@@ -232,4 +232,5 @@ It adds a few minutes, so make it only when the user wants it.
 - [ ] A hero has a real visual or a product preview with at least one moment, never filler and never a labeled placeholder
 - [ ] The first screen is composed as a whole with no dead empty band
 - [ ] No looping or bouncy motion, one easing curve, no animated layout properties
+- [ ] Squint test: squinting at the screen, or on a blurred screenshot, only one thing stands out (added in nv-skills)
 - [ ] Template check. If you swapped the product name for another product's, would the screen still fit? If yes, push the direction harder in the copy, the visual and the signature detail
